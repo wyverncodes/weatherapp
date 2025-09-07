@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+body{
+    background-color: rgb(156, 216, 224);
+   width: 70%;
+    margin: 0 auto;
+}
+.text{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 3rem;
+}
+.form-container{
+   
+   margin-top: 100px;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+  
+   
+}
+.input-box{
+    font-size: 2rem;
+    border: none;
+    line-height: 3rem;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.btn-submit{
+    border: none;
+    font-size: 2rem;
+    padding: 10px 40px;
+    border-radius: 10px;
+
+
+}
+.weather-card{
+    margin-top: 10px;
+   
+
+}
+.weather-data{
+    height: 20vh;
+
+    border-radius: 10px;
+    padding: 10px;
+    background-color: azure;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+p{
+    font-size: 1.5rem;
+}
+h2{
+    font-size: 2rem;
+}
